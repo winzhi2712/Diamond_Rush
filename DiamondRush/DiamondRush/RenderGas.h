@@ -23,7 +23,7 @@ struct EstadoRender {
 	int capSalida;
 	uint8_t hud[2][40];
 	uint16_t finalBuf[22][40];
-	uint16_t prevBuf[22][40];
+	uint16_t previoBuf[22][40];
 	uint8_t puertasAbiertas[3];
 	uint8_t jugadorHerido;
 	uint8_t panelPendiente;
@@ -44,7 +44,7 @@ static_assert(offsetof(EstadoRender, lenSalida) == 16, "Offset incorrecto: lenSa
 static_assert(offsetof(EstadoRender, capSalida) == 20, "Offset incorrecto: capSalida");
 static_assert(offsetof(EstadoRender, hud) == 24, "Offset incorrecto: hud");
 static_assert(offsetof(EstadoRender, finalBuf) == 104, "Offset incorrecto: finalBuf");
-static_assert(offsetof(EstadoRender, prevBuf) == 1864, "Offset incorrecto: previoBuf");
+static_assert(offsetof(EstadoRender, previoBuf) == 1864, "Offset incorrecto: previoBuf");
 static_assert(offsetof(EstadoRender, puertasAbiertas) == 3624, "Offset incorrecto: puertasAbiertas");
 static_assert(offsetof(EstadoRender, jugadorHerido) == 3627, "Offset incorrecto: jugadorHerido");
 static_assert(offsetof(EstadoRender, panelPendiente) == 3628, "Offset incorrecto: panelPendiente");
