@@ -21,7 +21,7 @@ private:
 		if (c < 0 || c >= columns) {
 			throw runtime_error("Out of bounds(columns)");
 		}
-		return r * c + c;
+		return r * columns + c;
 	}
 
 public:
