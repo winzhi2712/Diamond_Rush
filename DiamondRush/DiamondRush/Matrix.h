@@ -33,19 +33,19 @@ public:
 	}
 
 	E* data() {
-		return storage.data();
+		return matrix.data();
 	}
 
 	const E* data() const {
-		return storage.data();
+		return matrix.data();
 	} 
 
 	E getValue(int row, int column) const {
-		return storage[index(row, column)];
+		return matrix[index(row, column)];
 	}
 
 	void setValue(int row, int column, E value) {
-		storage[index(row, column)] = value;
+		matrix[index(row, column)] = value;
 	}
 	int getRows() {
 		return rows;
@@ -54,7 +54,7 @@ public:
 		return columns;
 	}
 	void setAll(E value) {
-		std::fill(storage.begin(), storage.end(), value);
+		std::fill(matrix.begin(), matrix.end(), value);
 	}
 
 	void setCurrent(int x, int y) {
