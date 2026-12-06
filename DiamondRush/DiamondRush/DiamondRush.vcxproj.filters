@@ -21,6 +21,9 @@
     <ClCompile Include="DiamondRush.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="test_render.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Matrix.h">
@@ -65,16 +68,5 @@
     <ClInclude Include="RenderGas.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="..\..\..\..\..\..\OneDrive\Documents\Arqui\Diamond_Rush\DiamondRush\DiamondRush\GAS\Render_equ.inc">
-      <Filter>GAS</Filter>
-    </None>
-    <None Include="..\..\..\..\..\..\OneDrive\Documents\Arqui\Diamond_Rush\DiamondRush\DiamondRush\GAS\Render_funciones.s">
-      <Filter>GAS</Filter>
-    </None>
-    <None Include="..\..\..\..\..\..\OneDrive\Documents\Arqui\Diamond_Rush\DiamondRush\DiamondRush\GAS\Render_tablas.s">
-      <Filter>GAS</Filter>
-    </None>
   </ItemGroup>
 </Project>

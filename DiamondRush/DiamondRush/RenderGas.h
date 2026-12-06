@@ -58,8 +58,11 @@ extern "C" {
 	void render_set_jugador_herido(EstadoRender* st, int herido);
 	void render_set_puerta_abierta(EstadoRender* st, int idx, int abierta);
 	void render_force_full_redraw(EstadoRender* st);
+	void combinar_buffer(EstadoRender* st);        // mapa + entidades + HUD -> finalBuf
+	void render_diferencial(EstadoRender* st);     // compara finalBuf con previoBuf y escribe el texto ANSI
+	void render_panel_lateral(EstadoRender* st);   // panel de controles (la llama render_diferencial)
 	int anexar(char* dst, int len, int cap, const char* src, int srcLen);
-	int numAText(char* dst, unsigned int n);
+	int numeroATexto(char* dst, unsigned int n);   // antes numAText: el .s lo exporta como numeroATexto
 	int irA(char* dst, int len, int cap, int row, int col);
 }
 
